@@ -1,0 +1,47 @@
+; ============================================================
+; Custom Reflectivity Color Table
+; Generado por Kiro a partir de los 19 colores RGB provistos
+; y de los breakpoints leidos de la imagen "custom colormap".
+;
+; Formato: GR (Gibson Ridge) - compatible con GR2Analyst,
+; GRLevel3/GRLevelX y RadarScope.
+;
+; Nota: Los breakpoints reales detectados en la imagen NO son
+; uniformes de 2.5 dBZ desde -5 hasta 75. Van de 0 a 75 dBZ,
+; con pasos de 2.5 dBZ salvo en 0-5, 5-10, 15-20 y 35-40 dBZ
+; (pasos de 5 dBZ). Los 19 colores originales se conservan sin
+; alterar; los 8 restantes son interpolaciones que ya existian
+; en la imagen de referencia.
+; ============================================================
+
+Product:   BR
+Units:     DBZ
+Step:      5
+
+SolidColor:   0   224 208 247
+SolidColor:   5   213 195 247
+SolidColor:  10   197 186 244
+SolidColor:  12.5 182 177 243
+SolidColor:  15   166 170 243
+SolidColor:  20   141 169 242
+SolidColor:  22.5 131 171 240
+SolidColor:  25   119 179 241
+SolidColor:  27.5 107 189 237
+SolidColor:  30    95 202 238
+SolidColor:  32.5  83 218 237
+SolidColor:  35    71 235 237
+SolidColor:  40   188 236 100
+SolidColor:  42.5 237 234  35
+SolidColor:  45   234 217  26
+SolidColor:  47.5 232 196  20
+SolidColor:  50   221 178  14
+SolidColor:  52.5 212 157  12
+SolidColor:  55   201 136  10
+SolidColor:  57.5 190 118   8
+SolidColor:  60   180  99   7
+SolidColor:  62.5 170  83   6
+SolidColor:  65   158  66   5
+SolidColor:  67.5 148  52   4
+SolidColor:  70   137  39   2
+SolidColor:  72.5 127  27   3
+SolidColor:  75   122  21   3
